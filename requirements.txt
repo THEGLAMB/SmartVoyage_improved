@@ -1,0 +1,16 @@
+-r requirements-graph.txt
+langchain==0.3.26
+langchain-openai==0.3.28
+python-a2a==0.5.4
+pymilvus==2.6.18
+pymysql==1.1.1
+sqlalchemy==2.0.42
+fastapi==0.116.1
+uvicorn==0.35.0
+itsdangerous==2.2.0
+mcp==1.18.0
+requests==2.32.4
+pydantic==2.11.7
+tzdata==2025.2
+flask==3.1.1
+werkzeug==3.1.3
