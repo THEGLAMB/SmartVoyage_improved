@@ -1,0 +1,12 @@
+.env*
+!.env.example
+.web_session_secret
+logs/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+*.pem
+*.key
